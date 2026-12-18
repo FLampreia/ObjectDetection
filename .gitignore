@@ -1,0 +1,22 @@
+# Backup
+BackUp/
+
+# Temporary files
+~$*
+
+# Development and generated outputs
+output/
+untitled-ui/
+
+# Previous processor directory
+/imageProcessing/
+
+# Internal development notes
+TODO.md
+Guiao_Apresentacao_ObjectDetection.md
+
+# Enterprise Architect project
+*.qea
+
+ObjectDetection.pptx
+ObjectDetection-FranciscoLampreia.pdf
