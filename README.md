@@ -101,7 +101,7 @@ Refer to the documentation of each component for its installation and configurat
 
 ## Academic Context
 
-This project was developed as the final-year project of a Bachelor's degree in Computer Engineering at the Polytechnic Institute of Portalegre, Portugal.
+This project was developed as the final-year project of a Bachelor's degree in Computer Engineering at the Polytechnic University of Portalegre, Portugal.
 
 **Year:** 2026
 
